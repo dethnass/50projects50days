@@ -1,11 +1,36 @@
 # 50 Projects in 50 Days - HTML/CSS and JavaScript
 
-This is the main repository for all of the projects in the course.
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-UPDATE LINK 👇
+This is the main repository for all of the projects in the course. A collection of 50 self-contained mini web projects built with vanilla HTML, CSS, and JavaScript to help you master front-end web development.
 
--   [Course Link](https://www.udemy.com/course/50-projects-50-days)
--   [Course Info Website](https://50projects50days.com)
+## 🚀 Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/bradtraversy/50projects50days.git
+
+# Navigate to any project
+cd 50projects50days/expanding-cards
+
+# Open index.html in your browser
+```
+
+Or visit the [**Project Hub**](index.html) to browse all projects!
+
+## 📚 Documentation
+
+- 📖 **[Complete Project Guide](PROJECT_GUIDE.md)** - Detailed guide with learning paths, project categories, and troubleshooting
+- 🤝 **[Contributing Guidelines](CONTRIBUTING.md)** - How to contribute to this project
+- 🌐 **[Project Hub](index.html)** - Interactive landing page with links to all 50 projects
+
+## 🔗 Course Links
+
+-   [Course Link](https://www.udemy.com/course/50-projects-50-days) - Enroll in the full Udemy course
+-   [Course Info Website](https://50projects50days.com) - Official course website with live demos
 
 |  #  | Project                                                                                                                     | Live Demo                                                                         |
 | :-: | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
@@ -60,7 +85,32 @@ UPDATE LINK 👇
 | 49  | [Todo List](https://github.com/bradtraversy/50projects50days/tree/master/todo-list)                                         | [Live Demo](https://50projects50days.com/projects/todo-list/)                     |
 | 50  | [Insect Catch Game](https://github.com/bradtraversy/50projects50days/tree/master/insect-catch-game)                         | [Live Demo](https://50projects50days.com/projects/insect-catch-game/)             |
 
-**NOTE ON PULL REQUESTS**: All of these projects are part of the course. While I do appreciate people trying to make some things prettier or adding new features, we are only accepting pull requests and looking at issues for bug fixes so that the code stays inline with the course
+## 🎯 Features
+
+- ✨ **Pure Vanilla JavaScript** - No frameworks, just native DOM APIs
+- 🎨 **Modern CSS** - Flexbox, Grid, animations, and transitions
+- 🚀 **No Build Tools** - Run directly in any modern browser
+- 📦 **Self-Contained** - Each project is completely independent
+- 🌐 **Real API Integration** - Some projects use public APIs (TMDB, GitHub, PokeAPI)
+- 📱 **Responsive Design** - Mobile-friendly implementations
+
+## 📂 Project Structure
+
+Each project follows a consistent structure:
+
+```
+project-name/
+├── index.html          # Main HTML file
+├── style.css           # Styling
+├── script.js           # JavaScript logic
+└── assets/            # Images, sounds (if needed)
+```
+
+## 🤝 Contributing
+
+**NOTE ON PULL REQUESTS**: All of these projects are part of the course. While we appreciate people trying to make improvements, we are only accepting pull requests and looking at issues for **bug fixes** so that the code stays aligned with the course.
+
+Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting any pull requests.
 
 ## License
 

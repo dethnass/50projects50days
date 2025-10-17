@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="50 Projects in 50 Days - HTML, CSS & JavaScript. A collection of mini web projects to improve your coding skills.">
+    <title>50 Projects in 50 Days | HTML, CSS & JavaScript</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0 0 10px 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin: 10px 0;
+            opacity: 0.9;
+        }
+
+        .intro {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .intro h2 {
+            color: #667eea;
+            margin-top: 0;
+        }
+
+        .intro p {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .intro .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .feature i {
+            color: #667eea;
+            font-size: 1.5rem;
+            margin-top: 5px;
+        }
+
+        .feature-content h3 {
+            margin: 0 0 5px 0;
+            color: #333;
+        }
+
+        .feature-content p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .project-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            align-self: flex-start;
+        }
+
+        .project-card h3 {
+            margin: 10px 0;
+            color: #333;
+            font-size: 1.2rem;
+        }
+
+        .project-card .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: auto;
+            transition: opacity 0.3s ease;
+            justify-content: center;
+        }
+
+        .project-card .btn:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-code"></i> 50 Projects in 50 Days</h1>
+            <p>HTML, CSS & JavaScript - Vanilla Web Development</p>
+            <p>Build your skills one project at a time</p>
+        </header>
+
+        <div class="intro">
+            <h2>Welcome to 50 Projects in 50 Days</h2>
+            <p>
+                This is a comprehensive collection of 50 self-contained mini web projects designed to help you 
+                master HTML, CSS, and vanilla JavaScript. Each project focuses on different aspects of web 
+                development, from animations and UI components to API integration and interactive applications.
+            </p>
+            
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-code"></i>
+                    <div class="feature-content">
+                        <h3>Vanilla JavaScript</h3>
+                        <p>Pure JavaScript with no frameworks or libraries</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-rocket"></i>
+                    <div class="feature-content">
+                        <h3>No Build Tools</h3>
+                        <p>Ready to run directly in your browser</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-layer-group"></i>
+                    <div class="feature-content">
+                        <h3>Self-Contained</h3>
+                        <p>Each project is independent and complete</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div class="feature-content">
+                        <h3>Learning Focused</h3>
+                        <p>Perfect for beginners and intermediate developers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+
+        <footer>
+            <p>
+                <strong>Course by <a href="https://traversymedia.com" target="_blank">Traversy Media</a></strong>
+            </p>
+            <p>
+                <a href="https://www.udemy.com/course/50-projects-50-days" target="_blank">
+                    <i class="fas fa-graduation-cap"></i> Enroll in the Course
+                </a>
+                | 
+                <a href="https://50projects50days.com" target="_blank">
+                    <i class="fas fa-link"></i> Official Website
+                </a>
+                |
+                <a href="https://github.com/bradtraversy/50projects50days" target="_blank">
+                    <i class="fab fa-github"></i> GitHub Repository
+                </a>
+            </p>
+            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">
+                © 2020-2021 Traversy Media | MIT License
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        const projects = [
+            { name: 'Expanding Cards', folder: 'expanding-cards' },
+            { name: 'Progress Steps', folder: 'progress-steps' },
+            { name: 'Rotating Navigation Animation', folder: 'rotating-nav-animation' },
+            { name: 'Hidden Search', folder: 'hidden-search' },
+            { name: 'Blurry Loading', folder: 'blurry-loading' },
+            { name: 'Scroll Animation', folder: 'scroll-animation' },
+            { name: 'Split Landing Page', folder: 'split-landing-page' },
+            { name: 'Form Input Wave', folder: 'form-input-wave' },
+            { name: 'Sound Board', folder: 'sound-board' },
+            { name: 'Dad Jokes', folder: 'dad-jokes' },
+            { name: 'Event Keycodes', folder: 'event-keycodes' },
+            { name: 'FAQ Collapse', folder: 'faq-collapse' },
+            { name: 'Random Choice Picker', folder: 'random-choice-picker' },
+            { name: 'Animated Navigation', folder: 'animated-navigation' },
+            { name: 'Incrementing Counter', folder: 'incrementing-counter' },
+            { name: 'Drink Water', folder: 'drink-water' },
+            { name: 'Movie App', folder: 'movie-app' },
+            { name: 'Background Slider', folder: 'background-slider' },
+            { name: 'Theme Clock', folder: 'theme-clock' },
+            { name: 'Button Ripple Effect', folder: 'button-ripple-effect' },
+            { name: 'Drag N Drop', folder: 'drag-n-drop' },
+            { name: 'Drawing App', folder: 'drawing-app' },
+            { name: 'Kinetic Loader', folder: 'kinetic-loader' },
+            { name: 'Content Placeholder', folder: 'content-placeholder' },
+            { name: 'Sticky Navigation', folder: 'sticky-navigation' },
+            { name: 'Double Vertical Slider', folder: 'double-vertical-slider' },
+            { name: 'Toast Notification', folder: 'toast-notification' },
+            { name: 'Github Profiles', folder: 'github-profiles' },
+            { name: 'Double Click Heart', folder: 'double-click-heart' },
+            { name: 'Auto Text Effect', folder: 'auto-text-effect' },
+            { name: 'Password Generator', folder: 'password-generator' },
+            { name: 'Good Cheap Fast', folder: 'good-cheap-fast' },
+            { name: 'Notes App', folder: 'notes-app' },
+            { name: 'Animated Countdown', folder: 'animated-countdown' },
+            { name: 'Image Carousel', folder: 'image-carousel' },
+            { name: 'Hoverboard', folder: 'hoverboard' },
+            { name: 'Pokedex', folder: 'pokedex' },
+            { name: 'Mobile Tab Navigation', folder: 'mobile-tab-navigation' },
+            { name: 'Password Strength Background', folder: 'password-strength-background' },
+            { name: '3D Boxes Background', folder: '3d-boxes-background' },
+            { name: 'Verify Account UI', folder: 'verify-account-ui' },
+            { name: 'Live User Filter', folder: 'live-user-filter' },
+            { name: 'Feedback UI Design', folder: 'feedback-ui-design' },
+            { name: 'Custom Range Slider', folder: 'custom-range-slider' },
+            { name: 'Netflix Mobile Navigation', folder: 'netflix-mobile-navigation' },
+            { name: 'Quiz App', folder: 'quiz-app' },
+            { name: 'Testimonial Box Switcher', folder: 'testimonial-box-switcher' },
+            { name: 'Random Image Generator', folder: 'random-image-generator' },
+            { name: 'Todo List', folder: 'todo-list' },
+            { name: 'Insect Catch Game', folder: 'insect-catch-game' }
+        ];
+
+        const projectsGrid = document.getElementById('projectsGrid');
+
+        projects.forEach((project, index) => {
+            const card = document.createElement('a');
+            card.className = 'project-card';
+            card.href = `./${project.folder}/index.html`;
+            
+            card.innerHTML = `
+                <span class="project-number">Project ${index + 1}</span>
+                <h3>${project.name}</h3>
+                <span class="btn">
+                    <i class="fas fa-eye"></i> View Demo
+                </span>
+            `;
+            
+            projectsGrid.appendChild(card);
+        });
+    </script>
+</body>
+</html>
